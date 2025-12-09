@@ -5,8 +5,9 @@
 package circulo;
 
 /**
- *
- * @author 6DAWT
+ * 
+ * @author Olga
+ * @version 05/01/2026
  */
 public class Circulo {
 
@@ -15,6 +16,9 @@ public class Circulo {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        int circulo;
+        int radio;
+        
     }
     
 }
